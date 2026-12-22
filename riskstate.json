@@ -1,10 +1,10 @@
 {
   "trade": null,
   "last_candle": 1797435000.0,
-  "day": "2026-12-21",
-  "day_start": 3.16,
+  "day": "2026-12-22",
+  "day_start": 2.99,
   "limit_sent": false,
   "streak": 0,
   "peak": 0.0,
-  "halt_sent": true
+  "halt_sent": false
 }
